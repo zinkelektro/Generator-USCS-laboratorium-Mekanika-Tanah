@@ -292,7 +292,7 @@
       (k.alamat ? '<div style="font-size:8pt">' + esc(k.alamat).replace(/\n/g, '<br>') + '</div>' : '') + '</td>';
     return '<table style="width:100%;border-collapse:collapse;border:none;margin-bottom:6px"><tr>' + side + mid + pad + '</tr></table>';
   }
-  function head(d) { return kopHtml() + '<h1>LAPORAN KLASIFIKASI TANAH (USCS)</h1><p class="c">' + esc(d.lab || 'Laboratorium Mekanika Tanah') + '</p>'; }
+  function head(d) { return kopHtml() + '<h1>LAPORAN KLASIFIKASI TANAH</h1><p class="c">' + esc(d.lab || 'Laboratorium Mekanika Tanah') + '</p>'; }
   function wrap(title, body) {
     return '<!DOCTYPE html><html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" lang="id"><head><meta charset="utf-8"><title>' + esc(title) + '</title><style>' + REPORT_CSS + '</style></head><body>' + body + '</body></html>';
   }
